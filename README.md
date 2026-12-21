@@ -1,26 +1,15 @@
-# My Student Portfolio
+# Iyappan S — Engineering Portfolio
 
-## About Me
-Hello! I am Iyappan, a first-year Mechanical Engineering student at KPRIET, Coimbatore.
+A responsive static portfolio website.
 
-I am interested in learning new technologies and developing my technical skills.
+## Preview locally
+Open `index.html` in a web browser. Keep the `assets` folder beside it.
 
-## Education
-- B.E. Mechanical Engineering
-- KPRIET, Coimbatore
+## Publish with GitHub Pages
+1. Sign in to GitHub and create a public repository named `YOUR-USERNAME.github.io`.
+2. Upload `index.html` and the `assets` folder to the repository root.
+3. In the repository, open Settings → Pages.
+4. Under Build and deployment, select Deploy from a branch, choose `main` and `/ (root)`, then Save.
+5. After GitHub Pages finishes deploying, your public site will be `https://YOUR-USERNAME.github.io/`.
 
-## Technical Skills
-- AutoCAD
-- MATLAB
-- C Programming
-- Microsoft Excel
-
-## Interests
-- Mechanical Design
-- Automobile Technology
-- Innovation and Robotics
-
-## Goals
-To improve my engineering knowledge, develop practical skills and build innovative projects.
-
-## Thank You!
+Replace YOUR-USERNAME with your actual GitHub username. You can update the files and upload them again whenever your portfolio changes.
